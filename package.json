@@ -1,0 +1,41 @@
+{
+  "name": "tgsrtc-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "TGSRTC WhatsApp Bot - Bus Ticketing System",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "db:sync": "node src/scripts/syncDb.js"
+  },
+  "keywords": [
+    "tgsrtc",
+    "whatsapp",
+    "ticketing",
+    "express",
+    "sequelize"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.14.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "pg": "^8.13.1",
+    "pg-hstore": "^2.3.4",
+    "qrcode": "^1.5.4",
+    "sequelize": "^6.37.5",
+    "sqlite3": "^5.1.7",
+    "uuid": "^11.0.5",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
